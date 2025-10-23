@@ -1,0 +1,14 @@
+C:\Users\lenovo\Desktop\Siana\FamilyApp-Zadacha\FamilyApp\bin\Debug\net8.0\FamilyApp.exe
+C:\Users\lenovo\Desktop\Siana\FamilyApp-Zadacha\FamilyApp\bin\Debug\net8.0\FamilyApp.deps.json
+C:\Users\lenovo\Desktop\Siana\FamilyApp-Zadacha\FamilyApp\bin\Debug\net8.0\FamilyApp.runtimeconfig.json
+C:\Users\lenovo\Desktop\Siana\FamilyApp-Zadacha\FamilyApp\bin\Debug\net8.0\FamilyApp.dll
+C:\Users\lenovo\Desktop\Siana\FamilyApp-Zadacha\FamilyApp\bin\Debug\net8.0\FamilyApp.pdb
+C:\Users\lenovo\Desktop\Siana\FamilyApp-Zadacha\FamilyApp\obj\Debug\net8.0\FamilyApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lenovo\Desktop\Siana\FamilyApp-Zadacha\FamilyApp\obj\Debug\net8.0\FamilyApp.AssemblyInfoInputs.cache
+C:\Users\lenovo\Desktop\Siana\FamilyApp-Zadacha\FamilyApp\obj\Debug\net8.0\FamilyApp.AssemblyInfo.cs
+C:\Users\lenovo\Desktop\Siana\FamilyApp-Zadacha\FamilyApp\obj\Debug\net8.0\FamilyApp.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\Desktop\Siana\FamilyApp-Zadacha\FamilyApp\obj\Debug\net8.0\FamilyApp.dll
+C:\Users\lenovo\Desktop\Siana\FamilyApp-Zadacha\FamilyApp\obj\Debug\net8.0\refint\FamilyApp.dll
+C:\Users\lenovo\Desktop\Siana\FamilyApp-Zadacha\FamilyApp\obj\Debug\net8.0\FamilyApp.pdb
+C:\Users\lenovo\Desktop\Siana\FamilyApp-Zadacha\FamilyApp\obj\Debug\net8.0\FamilyApp.genruntimeconfig.cache
+C:\Users\lenovo\Desktop\Siana\FamilyApp-Zadacha\FamilyApp\obj\Debug\net8.0\ref\FamilyApp.dll
